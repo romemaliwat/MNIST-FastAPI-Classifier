@@ -1,0 +1,5 @@
+mnist_model.pkl
+__pycache__/
+*.pyc 
+*.env 
+mnist_model.pkl
